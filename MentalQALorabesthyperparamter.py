@@ -6,15 +6,6 @@ Cross‑validate QCRI/Fanar‑1‑9B for multi‑label classification (labels A�
 * GradualWarmupSchedulerV2 → CosineAnnealingLR (warm‑up 1 epoch, ×10 scale)
 * **Metrics logged:** weighted‑F1 and Jaccard score
 
-Early stopping has been removed as requested.
-Best hyperparameters used:
-- learning_rate: 0.00043797
-- weight_decay: 0.08013
-- warmup_ratio: 0.05284 (simulated via warm-up scheduler)
-- per_device_train_batch_size: 32
-- gradient_accumulation_steps: 2
-- LoRA r: 16, alpha: 32, dropout: 0.05
-- Best weighted-F1 (from Optuna search): 0.5691
 """
 from __future__ import annotations
 import ast, random, json, statistics
