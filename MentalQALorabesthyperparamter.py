@@ -178,7 +178,7 @@ if __name__ == "__main__":
         f1_scores.append(train_fold(fid, train_idx.tolist(), val_idx.tolist()))
 
     avg = statistics.mean(f1_scores)
-    print("\nPer‑fold weighted‑F1:", [f"{s:.4f}" for s in f1_scores])
+    print("\nPer-----fold weighted‑F1:", [f"{s:.4f}" for s in f1_scores])
     print(f"Average weighted‑F1: {avg:.4f}")
 
     Path("./fanar9b_cv").mkdir(parents=True, exist_ok=True)
