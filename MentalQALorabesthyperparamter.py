@@ -4,8 +4,6 @@ Cross‑validate QCRI/Fanar‑1‑9B for multi‑label classification (labels A�
 --------------------------------------------------------------------------
 * LoRA + 4‑bit quantisation
 * GradualWarmupSchedulerV2 → CosineAnnealingLR (warm‑up 1 epoch, ×10 scale)
-* **Metrics logged:** weighted‑F1 and Jaccard score
-
 """
 from __future__ import annotations
 import ast, random, json, statistics
