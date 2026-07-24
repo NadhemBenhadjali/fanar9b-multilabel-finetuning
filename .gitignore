@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+data/*.tsv
+data/*.csv
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+
+# Model and experiment tracking files
+wandb/
+mlruns/
+checkpoint-*/
+*.safetensors
